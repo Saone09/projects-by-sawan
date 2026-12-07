@@ -1,141 +1,65 @@
 # 🚀 Projects by Sawan
 
-Welcome to my project portfolio! This repository contains two completed software development projects developed as part of my technical project assignments.
+Welcome to my GitHub project repository!
 
-Each project demonstrates practical implementation of software engineering concepts, backend development, database management, API development, and system architecture.
+This repository contains two software development projects completed as part of my technical project assignments.
 
----
+## 📂 Projects
 
-## 📁 Projects Overview
+### 1. DBCP – Digital Banking Core Platform
 
-### 1. BE-01: Digital Banking Core Platform
+A software development project focused on banking operations and financial transaction management.
 
-**Description:**
+**Project Folder:** `DBCP/`
 
-A backend-focused digital banking system designed to manage customers, bank accounts, financial transactions, and secure banking operations.
+The project source code, configuration files, and related documentation are available inside the folder.
 
-**Key Features:**
-- Customer Management
-- Bank Account Management
-- Secure Fund Transfers
-- Double-Entry Ledger System
-- Transaction Management
-- KYC Verification
-- Transaction Limits
-- Account Statements
-- Audit Logging
-- Idempotent Transaction Processing
+### 2. Distributed URL Shortener
 
-**Technology Stack:**
-- Java 21
-- Spring Boot
-- Spring Data JPA
-- PostgreSQL
-- Apache Kafka
-- Keycloak
-- OAuth2 / JWT
-- Maven
-- Docker
-- Flyway
+A web-based application designed to shorten long URLs into compact and shareable links.
 
-**Architecture:** Layered Architecture (Controller, Service, Repository, Entity).
+**Project Folder:** `distrbutive url shortner/`
+
+The project source code, configuration files, and related documentation are available inside the folder.
 
 ---
 
-### 2. BE-04: Distributed URL Shortener and Event Tracking System
-
-**Description:**
-
-A web-based URL shortening platform that converts long URLs into short, shareable links and tracks user interactions through an analytics dashboard.
-
-**Key Features:**
-- Short URL Generation
-- Unique Short Codes
-- URL Redirection
-- URL Expiration
-- Click Tracking
-- Analytics Dashboard
-- REST API Integration
-- Rate Limiting
-- URL Management
-
-**Technology Stack:**
-- Python
-- Flask
-- SQLAlchemy
-- SQLite / PostgreSQL
-- HTML
-- CSS
-- JavaScript
-- Chart.js
-- Redis (Optional)
-
-**Architecture:** Modular Flask Application using Blueprints and REST APIs.
-
----
-
-## 📂 Repository Structure
+## 📁 Repository Structure
 
 ```text
 projects-by-sawan/
 │
-├── BE-01/
-│   ├── src/
-│   ├── pom.xml
-│   └── README.md
+├── DBCP/
+│   └── Banking Core Platform
 │
-├── BE-04/
-│   ├── app/
-│   ├── requirements.txt
-│   └── README.md
+├── distrbutive url shortner/
+│   └── URL Shortener Application
+│
+├── .gitignore
 │
 └── README.md
 ```
 
-*The folder names and structure should match the actual uploaded project directories.*
-
----
-
-## ⚙️ Installation and Execution
-
-Each project has its own dependencies and execution instructions.
-
-Please refer to the individual project README files for:
-
-- Installation requirements
-- Environment configuration
-- Database setup
-- Running instructions
-- API documentation
-- Testing procedures
-
----
-
 ## 🎯 Project Objectives
 
-These projects demonstrate practical knowledge of:
-
-- Backend Application Development
-- Database Design and Management
-- RESTful API Development
-- Software Architecture
-- Authentication and Security
-- Event Tracking and Analytics
-- Software Testing
-- Version Control using Git and GitHub
-
----
+- Apply practical software development concepts.
+- Develop functional software applications.
+- Understand application architecture and implementation.
+- Practice coding, debugging, and testing.
+- Maintain project documentation and source code using GitHub.
 
 ## 👨‍💻 Developer
 
 **Sawan Turkar**
 
-GitHub: [@Saone09](https://github.com/Saone09)
+GitHub: [Saone09](https://github.com/Saone09)
 
 Repository: [projects-by-sawan](https://github.com/Saone09/projects-by-sawan)
 
 ---
 
-## 📜 License
+## 📌 Project Information
 
-This repository is intended for educational and project evaluation purposes.
+Both projects are maintained in separate directories for easy navigation and technical evaluation.
+
+For installation instructions, dependencies, configuration, and execution steps, refer to the documentation provided inside each project folder.
